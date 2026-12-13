@@ -30,7 +30,7 @@ A compact cycloidal actuator for robot arms.
 |---|---|
 | Type | Cycloid (tool steel) |
 | Reduction ratio | 31:1 |
-| Efficiency | 74% (lifting, 15–28 N·m) |
+| Efficiency | 81% (lifting, 15–28 N·m) |
 | Backlash | ~6 arcmin |
 | Output encoder | MPS MA600, 0.33 arcmin resolution |
 
